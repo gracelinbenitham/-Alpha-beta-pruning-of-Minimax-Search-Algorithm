@@ -158,7 +158,7 @@ play_game()
 ```
 # OUTPUT:
 
-![alt text](image.png)
+<img width="330" height="575" alt="image" src="https://github.com/user-attachments/assets/84156c1f-c332-45a4-b642-322ffa11420e" />
 
 # Result :
 
